@@ -4,15 +4,12 @@ node_modules/
 # Build output
 dist/
 
-# Runtime data
-pids
-*.pid
-*.seed
-*.pid.lock
-
-# dotenv environment variables file
+# Environment variables
 .env
 .dev.vars
+
+# Wrangler
+.wrangler/
 
 # PM2
 .pm2/
@@ -20,14 +17,19 @@ pids/
 logs/
 *.log
 
-# Backup files
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Backup
 *.backup
 *.bak
 *.tar.gz
 *.zip
 
-# Wrangler
-.wrangler/
-
-# Credentials - NEVER COMMIT
+# Credentials (NEVER COMMIT!)
 CREDENTIALS.md
